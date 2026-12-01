@@ -8,6 +8,6 @@ Reusable AI engineering agent skills for building, testing and deploying AI appl
 - [Portable AI Engineer instructions](AI_ENGINEER_PORTABLE.md)
 - [Core agent skill](skills/ai-engineer/SKILL.md)
 
-Version 1.0.0. Includes Claude and Codex plugin manifests. Platform compatibility and runtime behaviour should be validated before production use.
+Includes Claude and Codex plugin manifests. Platform compatibility and runtime behaviour should be validated before production use.
 
 Public source repository; no open-source licence is currently specified.
