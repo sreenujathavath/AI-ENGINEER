@@ -1,13 +1,22 @@
 # AI ENGINEER
 
-Reusable AI engineering agent skills for building, testing and deploying AI applications, agents and websites, with business operations and source-backed regulatory research workflows.
+Reusable engineering procedures for AI applications, agents, RAG, SaaS, deployment and source-backed regulatory research.
 
-## Getting started
+**v1.1.0 development candidate — not a certified or published release.** Skills guide a host AI; they do not provide independent execution, credentials, device access or guaranteed security.
 
-- [Start here](START_HERE.md)
-- [Portable AI Engineer instructions](AI_ENGINEER_PORTABLE.md)
-- [Core agent skill](skills/ai-engineer/SKILL.md)
+## Quick start
 
-Version 1.0.0. Includes Claude and Codex plugin manifests. Platform compatibility and runtime behaviour should be validated before production use.
+Read [installation](INSTALLATION.md), then invoke the skill on an authorized project. See [compatibility](COMPATIBILITY.md) for untested platforms and [evaluation scenarios](evaluations/developer-readiness.md) for reproducible acceptance criteria.
 
-Public source repository; no open-source licence is currently specified.
+## Included skills
+
+- [AI Engineer](skills/ai-engineer/SKILL.md)
+- [Portable instructions](AI_ENGINEER_PORTABLE.md)
+
+## Validation
+
+Run `python3 tests/validate.py` from the repository root. Static checks are not runtime compatibility tests.
+
+See [contributing](CONTRIBUTING.md), [security](SECURITY.md), [changelog](CHANGELOG.md) and [roadmap](ROADMAP.md).
+
+Public source; reuse licence pending owner decision. No general redistribution permission is asserted.

@@ -10,10 +10,14 @@
         "developerName": "JATHAVATH ASHRITH",
         "displayName": "AI Engineer",
         "longDescription": "Reusable AI engineering, testing, deployment, business operations and source-backed regulatory research workflows across conversations and projects.",
-        "shortDescription": "Build, test and deploy AI"
+        "shortDescription": "Build, test and deploy AI",
+        "defaultPrompt": [
+          "Build a small tested AI application with a realistic budget and deployment plan.",
+          "Review an AI application for reliability, security and engineering gaps."
+        ]
       }
     }
   },
   "name": "ai-engineer",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
