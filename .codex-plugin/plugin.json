@@ -1,0 +1,19 @@
+{
+  "interface": {
+    "developerName": "JATHAVATH ASHRITH",
+    "displayName": "AI Engineer",
+    "longDescription": "Reusable AI engineering, testing, deployment, business operations and source-backed regulatory research workflows across conversations and projects.",
+    "shortDescription": "Build, test and deploy AI",
+    "category": "Other",
+    "capabilities": [],
+    "defaultPrompt": null
+  },
+  "name": "ai-engineer",
+  "version": "1.0.0",
+  "description": "AI engineering, testing, deployment, business operations and source-backed regulatory research workflows.",
+  "author": {
+    "name": "JATHAVATH ASHRITH"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

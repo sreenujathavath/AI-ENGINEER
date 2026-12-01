@@ -1,0 +1,9 @@
+interface:
+  display_name: AI Engineer
+  short_description: Build, test and operate AI products responsibly
+  default_prompt: Use $ai-engineer to turn my requirements into a tested AI application
+    with a realistic budget and deployment plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "JATHAVATH ASHRITH"
+  },
+  "description": "AI engineering, testing, deployment, business operations and source-backed regulatory research workflows.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "developerName": "JATHAVATH ASHRITH",
+        "displayName": "AI Engineer",
+        "longDescription": "Reusable AI engineering, testing, deployment, business operations and source-backed regulatory research workflows across conversations and projects.",
+        "shortDescription": "Build, test and deploy AI"
+      }
+    }
+  },
+  "name": "ai-engineer",
+  "version": "1.0.0"
+}
